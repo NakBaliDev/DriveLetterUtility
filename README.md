@@ -44,7 +44,7 @@ Rename a drive’s volume label so it’s easier to recognize, such as **Data**,
 
 ## Getting Started
 
-1. Download the latest release from the [Releases](https://github.com/<your-username>/<your-repo>/releases) page.
+1. Download the latest release from the [Releases](https://github.com/NakBaliDev/DriveLetterUtility/releases) page.
 2. Run **Drive Letter Utility** *(run as Administrator if prompted by Windows to allow drive changes)*.
 3. Select a drive from the list, choose your action (**Change Letter**, **Swap Letter**, or **Change Label**), and your update is applied immediately.
 
