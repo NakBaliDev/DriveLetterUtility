@@ -41,6 +41,11 @@ Rename a drive’s volume label so it’s easier to recognize, such as **Data**,
 - Fixing shortcuts or programs that stopped working because a drive letter changed.
 - Giving drives clear, meaningful names to stay organized.
 
+## Requirements
+
+- Windows 7 or newer
+- Administrator privileges
+
 ## Getting Started
 
 1. Download the latest release from the [Releases](https://github.com/NakBaliDev/DriveLetterUtility/releases) page.
