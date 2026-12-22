@@ -14,7 +14,7 @@ Developed by **[DevataKom](https://devatakom.web.id)**.
 ## Screenshot
 
 <p align="center">
-  <img src="/docs/screenshot.png" alt="Drive Letter Utility Screenshot" width="700" />
+  <img src="/docs/screenshot.PNG" alt="Drive Letter Utility Screenshot" width="700" />
 </p>
 
 ## Key Features
