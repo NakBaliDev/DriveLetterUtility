@@ -62,7 +62,7 @@ When reporting a bug, it helps to include:
 
 ## License
 
-Copyright (c) 2026 DevataKom (https://devatakom.web.id). All Rights Reserved.
+Copyright (c) 2026 DevataKom. All Rights Reserved.
 
 This software is proprietary and closed source.
 No permission is granted to copy, modify, publish, distribute, sublicense,
