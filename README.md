@@ -2,7 +2,6 @@
 
 A lightweight Windows app that lets you manage drive letters and drive labels quickly—without opening Disk Management or fiddling with the command line. Just select a drive, make your change, and it’s applied right away.
 
-Developed by **[DevataKom](https://devatakom.web.id)**.
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
 ![License](https://img.shields.io/badge/License-Closed%20Source-red)
