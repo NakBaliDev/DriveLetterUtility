@@ -53,7 +53,7 @@ Rename a drive’s volume label so it’s easier to recognize, such as **Data**,
 
 ## Bug Reports & Feedback
 
-Found a bug or have a suggestion? Please submit a report through the [Issues](https://github.com/<your-username>/<your-repo>/issues) page.
+Found a bug or have a suggestion? Please submit a report through the [Issues](https://github.com/NakBaliDev/DriveLetterUtility/issues) page.
 
 When reporting a bug, it helps to include:
 - Your Windows version
